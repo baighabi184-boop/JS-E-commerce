@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      margin: 0;
+    }
+
+    /* HERO BACKGROUND */
+    .hero-bg {
+      background-image: url("assets/media/2.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+      width: 100%;
+    }
+
+    /* GLASS EFFECT */
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(1px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* LIGHT GLASS (SECOND PAGE) */
+    .glass-light {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(8px);
+    }
+    /* 3nd section */
+    .card{
+  transition: all 0.8s ease;
+}
+
+.card-ui{
+  width:220px;
+  height:340px;
+  background:#fff;
+  border-radius:24px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.12);
+}
+
+  </style>
+</head>
+
+<body class="text-white">
+
+  <!-- ================= PAGE 1 : HERO ================= -->
+  <section class="hero-bg flex items-center justify-center">
+    <div class="glass rounded-3xl w-[95%] max-w-6xl p-8">
+
+      <!-- NAVBAR -->
+      <div class="flex justify-between items-center mb-10">
+        <h1 class="text-xl font-semibold">VELORA</h1>
+<ul class="flex gap-6 text-sm glass px-6 py-2 rounded-full">
+  <li><a href="D:\1st all done projects\java e-commerce website\home.html" class="cursor-pointer">Home</a></li>
+  <li><a href="D:\1st all done projects\java e-commerce website\women.html" class="cursor-pointer">Womens</a></li>
+  <li><a href="D:\1st all done projects\java e-commerce website\mens.html" class="cursor-pointer">Mens</a></li>
+  <li><a href="D:\1st all done projects\java e-commerce website\accesories.html" class="cursor-pointer">Accessories</a></li> 
+</ul>
+
+
+        <div class="flex gap-3">
+          <span class="w-8 h-8 glass flex items-center justify-center rounded-full">f</span>
+          <span class="w-8 h-8 glass flex items-center justify-center rounded-full">ig</span>
+          <span class="w-8 h-8 glass flex items-center justify-center rounded-full">x</span>
+        </div>
+      </div>
+
+      <!-- HERO CONTENT -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+        <!-- LEFT -->
+        <div>
+          <h2 class="text-5xl md:text-6xl font-light leading-tight">
+            Fashion &  <br />Jewelry 
+          </h2>
+
+          <p class="text-gray-300 mt-6 max-w-md text-sm">
+           “From elegant jewelry to stylish fashion, treasures that hold your most special moments.”
+          </p>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="grid grid-cols-2 gap-4">
+
+          <div class="glass col-span-2 p-4 rounded-2xl flex gap-4 items-center">
+            <div class="w-24 h-24 glass flex items-center justify-center rounded-xl text-sm overflow-hidden">
+  <img src="assets/media/14.png" alt="" class="w-full h-full object-cover">
+</div>
+
+            <div>
+              <h3 class="text-sm font-semibold">
+                PLUNGE INTO THE WORLD OF EXQUISITE
+              </h3>
+              <button class="mt-2 text-xs border px-4 py-1 rounded-full">
+                View More
+              </button>
+            </div>
+          </div>
+
+        <div class="glass h-32 rounded-xl flex items-center justify-center text-sm overflow-hidden">
+  <img src="assets/media/4.png" alt="" class="w-full h-full object-cover">
+</div>
+
+<div class="glass h-32 rounded-xl flex items-center justify-center text-sm overflow-hidden">
+  <img src="assets/media/10.png" alt="" class="w-full h-full object-cover">
+</div>
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PAGE 2 ================= -->
+  <section class="bg-[#f5f6f7] text-gray-900">
+
+    <!-- HEADER -->
+    <header class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+    
+
+     
+    </header>
+
+    <!-- HERO TEXT -->
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-light leading-tight max-w-3xl">
+        DIVE INTO A WORLD OF ENDLESS <br />
+        <span class="font-semibold">FASHION POSSIBILITIES</span>
+      </h2>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+<div class="bg-white rounded-3xl h-[420px] overflow-hidden">
+  <img src="assets/media/71.png" alt=""
+       class="w-full h-full object-cover">
+</div>
+
+
+        <div class="glass-light rounded-3xl p-6 text-center">
+          <h3 class="text-lg font-semibold">Explore More Products</h3>
+          <button id="exploreBtn"
+            class="mt-4 px-6 py-2 rounded-full bg-black text-white text-sm">
+            EXPLORE
+          </button>
+
+          <div class="mt-6 flex justify-center gap-6 text-sm">
+            <div>
+              <p class="font-semibold">480+</p>
+              <p class="text-gray-500">Collections</p>
+            </div>
+            <div>
+              <p class="font-semibold">1200+</p>
+              <p class="text-gray-500">Products</p>
+            </div>
+          </div>
+        </div>
+
+       <div class="bg-white rounded-3xl h-[420px] overflow-hidden">
+  <img src="assets/media/8.png" alt=""
+       class="w-full h-full object-cover">
+</div>
+
+      </div>
+    </div>
+
+ <!-- FEATURED COLLECTION GRID -->
+<div class="bg-[#430102] py-20 mt-20">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="flex justify-between items-center mb-10">
+      <h3 class="text-2xl font-light text-white">FEATURED COLLECTION</h3>
+    </div>
+
+    <!-- GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- PRODUCT CARD TEMPLATE -->
+      <!-- PRODUCT 1 -->
+      <div class="bg-black border-2 rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/1to1 (1).jpg" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 1</h4>
+        <p class="text-gray-400 text-sm mb-2">$49.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★<span class="text-gray-500">★</span></div>
+        <button onclick="addToCart('Product 1')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/1to1 (2).jpg" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 2</h4>
+        <p class="text-gray-400 text-sm mb-2">$39.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+        <button onclick="addToCart('Product 2')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/1to1 (3).jpg" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 3</h4>
+        <p class="text-gray-400 text-sm mb-2">$59.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★<span class="text-gray-500">★★</span></div>
+        <button onclick="addToCart('Product 3')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 4 -->
+      <div class="bg-black border-2 rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/pl (6).jpg" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 4</h4>
+        <p class="text-gray-400 text-sm mb-2">$44.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★<span class="text-gray-500">★</span></div>
+        <button onclick="addToCart('Product 4')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 5 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/pl (7).jpg" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 5</h4>
+        <p class="text-gray-400 text-sm mb-2">$34.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+        <button onclick="addToCart('Product 5')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 6 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/270d8155ddc94f8bc72b0853fae82dbd.jpg" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 6</h4>
+        <p class="text-gray-400 text-sm mb-2">$64.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★<span class="text-gray-500">★</span></div>
+        <button onclick="addToCart('Product 6')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 7 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/13.png" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 7</h4>
+        <p class="text-gray-400 text-sm mb-2">$54.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★<span class="text-gray-500">★★</span></div>
+        <button onclick="addToCart('Product 7')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 8 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/14.png" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 8</h4>
+        <p class="text-gray-400 text-sm mb-2">$39.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+        <button onclick="addToCart('Product 8')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 9 -->
+      <div class="bg-black border-2 rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/15.png" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 9</h4>
+        <p class="text-gray-400 text-sm mb-2">$29.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★<span class="text-gray-500">★★</span></div>
+        <button onclick="addToCart('Product 9')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 10 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/Saint Laurent Opyum YSL Logo-Heel Sandals with Golden Hardware.jpg" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 10</h4>
+        <p class="text-gray-400 text-sm mb-2">$49.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+        <button onclick="addToCart('Product 10')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 11 -->
+      <div class="bg-black border-2  rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/gu (13).png" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 11</h4>
+        <p class="text-gray-400 text-sm mb-2">$59.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★<span class="text-gray-500">★</span></div>
+        <button onclick="addToCart('Product 11')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- PRODUCT 12 -->
+      <div class="bg-black border-2 rounded-2xl p-4">
+        <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+          <img src="assets/media/gu (15).png" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <h4 class="text-sm font-light text-white mb-1">Product 12</h4>
+        <p class="text-gray-400 text-sm mb-2">$34.99</p>
+        <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+        <button onclick="addToCart('Product 12')" class="w-full py-2 border border-white text-xs tracking-widest uppercase text-white hover:bg-white hover:text-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+  function addToCart(productName) {
+    alert(productName + " added to cart!");
+  }
+</script>
+
+
+   <!-- ================= ELEVATE SECTION 1 ================= -->
+<section class="max-w-7xl mx-auto px-6 mt-24 pb-24">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+    <!-- TEXT -->
+    <div>
+      <h3 class="text-3xl font-light mb-4">
+        ELEVATE YOUR WARDROBE <br />
+        WITH OUR FASHION FINDS
+      </h3>
+      <p class="text-gray-600 text-sm max-w-md">
+        Discover premium outfits curated for modern style and comfort.
+      </p>
+    </div>
+
+    <!-- IMAGE RIGHT -->
+   <div class="bg-white rounded-3xl h-[420px] overflow-hidden">
+  <img src="assets/media/Beige Aesthetic Fashion Clothing Collection Medium Banner.png" alt=""
+       class="w-full h-full object-cover">
+</div>
+
+
+  </div>
+</section>
+
+
+
+<!-- ================= ELEVATE SECTION 2 (REVERSED) ================= -->
+<section class="max-w-7xl mx-auto px-6 pb-24">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+    <!-- IMAGE LEFT -->
+    <div class="bg-white rounded-3xl h-[420px] overflow-hidden">
+  <img src="assets/media/12.png" alt=""
+       class="w-full h-full object-cover">
+</div>
+
+    <!-- TEXT RIGHT -->
+    <div class="order-1 md:order-2">
+      <h3 class="text-3xl font-light mb-4">
+        REDEFINE YOUR STYLE <br />
+        WITH MODERN ESSENTIALS
+      </h3>
+      <p class="text-gray-600 text-sm max-w-md">
+        Timeless designs crafted for everyday elegance and confidence.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+ 
+
+  <!-- JS -->
+ <script>
+  /* EXPLORE BUTTON */
+  const exploreBtn = document.getElementById("exploreBtn");
+
+  if (exploreBtn) {
+    exploreBtn.addEventListener("click", () => {
+      alert("Products section coming soon ✨");
+    });
+  }
+
+  /* TOGGLE FEATURED */
+  const toggleBtn = document.getElementById("toggleBtn");
+  const wrapper = document.getElementById("cardsWrapper");
+
+  if (toggleBtn && wrapper) {
+    toggleBtn.addEventListener("click", () => {
+      const cards = document.querySelectorAll(".card");
+      wrapper.appendChild(cards[0]);
+    });
+  }
+</script>
+
+
+ <!-- FOOTER -->
+<footer
+  id="veloraFooter"
+  class="relative bg-[#430102] overflow-hidden h-screen flex flex-col justify-between"
+>
+  <!-- TOP CONTENT -->
+  <div
+    class="relative z-10 max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-4 gap-12 text-white flex-grow"
+  >
+    <!-- ABOUT -->
+    <div>
+      <p class="text-sm leading-relaxed">
+        Velora is a modern fashion & lifestyle brand focused on clean design,
+        premium quality, and timeless aesthetics.
+      </p>
+    </div>
+
+    <!-- EXPLORE -->
+    <div>
+      <h4 class="text-sm font-semibold mb-4 uppercase tracking-wider">
+        Explore
+      </h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-black transition">Shop</a></li>
+        <li><a href="#" class="hover:text-black transition">Collections</a></li>
+        <li><a href="#" class="hover:text-black transition">About</a></li>
+        <li><a href="#" class="hover:text-black transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL -->
+    <div>
+      <h4 class="text-sm font-semibold mb-4 uppercase tracking-wider">
+        Follow
+      </h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-black transition">Instagram</a></li>
+        <li><a href="#" class="hover:text-black transition">Pinterest</a></li>
+        <li><a href="#" class="hover:text-black transition">Facebook</a></li>
+      </ul>
+    </div>
+
+    <!-- CTA -->
+    <div class="space-y-4">
+      <button
+        class="w-full py-3 rounded-full border border-black text-sm hover:bg-black hover:text-white transition"
+      >
+        Contact Velora
+      </button>
+      <button
+        class="w-full py-3 rounded-full bg-black text-white text-sm hover:opacity-80 transition"
+      >
+        Courses & Tools
+      </button>
+    </div>
+  </div>
+
+  <!-- HUGE CENTER TEXT -->
+  <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full flex justify-center pointer-events-none select-none">
+    <h1
+      id="veloraBigText"
+      class="text-[22vw] font-black uppercase leading-none tracking-tight text-black opacity-95"
+    >
+      VELORA
+    </h1>
+  </div>
+</footer>
+
+<script>
+  const footer = document.getElementById("veloraFooter");
+  const bigText = document.getElementById("veloraBigText");
+
+  footer.addEventListener("mouseenter", () => {
+    bigText.style.opacity = "1";
+  });
+
+  footer.addEventListener("mouseleave", () => {
+    bigText.style.opacity = "0.95";
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-[#e6e5e2] text-gray-900 overflow-x-hidden">
+
+<!-- ================= NAVBAR ================= -->
+<nav id="navbar" class="fixed top-0 left-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+
+    <h1 class="text-xl font-semibold tracking-widest">VELORA</h1>
+
+    <ul class="flex gap-6 text-sm bg-white/60 backdrop-blur-md px-6 py-2 rounded-full">
+<ul class="flex gap-6 text-sm glass px-6 py-2 rounded-full">
+  <li><a href="D:\1st all done projects\java e-commerce website\home.html" class="cursor-pointer">Home</a></li>
+  <li><a href="D:\1st all done projects\java e-commerce website\women.html" class="cursor-pointer">Womens</a></li>
+  <li><a href="D:\1st all done projects\java e-commerce website\mens.html" class="cursor-pointer">Mens</a></li>
+  <li><a href="D:\1st all done projects\java e-commerce website\accesories.html" class="cursor-pointer">Accessories</a></li> 
+</ul>
+
+
+    </ul>
+
+    <div class="flex gap-3">
+      <span class="w-8 h-8 bg-white/60 backdrop-blur-md flex items-center justify-center rounded-full">f</span>
+      <span class="w-8 h-8 bg-white/60 backdrop-blur-md flex items-center justify-center rounded-full">ig</span>
+      <span class="w-8 h-8 bg-white/60 backdrop-blur-md flex items-center justify-center rounded-full">x</span>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= HERO WITH SLIDER ================= -->
+<section class="h-screen pt-24 relative overflow-hidden">
+
+  <!-- Slider -->
+  <div class="absolute inset-0">
+    <div id="slider" class="flex h-full transition-transform duration-700">
+
+      <!-- Slide 1 -->
+      <div class="min-w-full h-full relative">
+        <img src="assets/media/op (3).png"
+             class="absolute inset-0 w-full h-full object-cover"
+             alt="">
+        <div class="absolute inset-0 bg-black/40"></div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="min-w-full h-full relative">
+        <img src="assets/media/oi (7).jpg"
+             class="absolute inset-0 w-full h-full object-cover"
+             alt="">
+        <div class="absolute inset-0 bg-black/40"></div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="min-w-full h-full relative">
+        <img src="assets/media/op (5).png"
+             class="absolute inset-0 w-full h-full object-cover"
+             alt="">
+        <div class="absolute inset-0 bg-black/40"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Content Overlay -->
+  <div class="relative z-10 h-full flex items-center">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+
+      <!-- Left -->
+      <div class="space-y-10 text-white">
+
+        <p class="text-xs tracking-[0.4em] uppercase opacity-70">
+          Luxury Fashion House
+        </p>
+
+        <h1 class="text-6xl md:text-7xl lg:text-8xl font-extralight tracking-widest uppercase">
+          VELORA
+        </h1>
+
+        <p class="max-w-md leading-relaxed opacity-80">
+          Experience premium fashion, timeless elegance and curated collections
+          for a modern lifestyle.
+        </p>
+
+        <div class="flex gap-6">
+          <button class="px-12 py-3 bg-white text-black uppercase tracking-widest text-sm hover:opacity-80 transition">
+            Shop Now
+          </button>
+
+          <button class="px-12 py-3 border border-white uppercase tracking-widest text-sm hover:bg-white hover:text-black transition">
+            Explore
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Featured Product -->
+      <div class="relative">
+        <div class="h-[400px] rounded-[3rem] bg-white shadow-2xl overflow-hidden">
+          <img
+            src="assets/media/pl (3).jpg"
+            alt="Featured Product"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <div class="absolute -top-8 -right-8 w-32 h-32 border border-white/40 rounded-full"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Slider Controls -->
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex gap-4 z-20">
+    <button onclick="prevSlide()" class="w-10 h-10 border border-white text-white hover:bg-white hover:text-black transition">‹</button>
+    <button onclick="nextSlide()" class="w-10 h-10 border border-white text-white hover:bg-white hover:text-black transition">›</button>
+  </div>
+
+</section>
+
+<!-- ================= JS ================= -->
+<script>
+  const slider = document.getElementById("slider");
+  let index = 0;
+
+  function updateSlider() {
+    slider.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  function nextSlide() {
+    index = (index + 1) % 3;
+    updateSlider();
+  }
+
+  function prevSlide() {
+    index = (index - 1 + 3) % 3;
+    updateSlider();
+  }
+
+  setInterval(nextSlide, 5000);
+</script>
+ <!-- ================= TOP SALE ================= -->
+    <section class="bg-[#430102] py-20 text-white ">
+      <div class="max-w-7xl mx-auto px-6 ">
+        <h3
+          class="text-center text-xl font-light tracking-widest mb-12 uppercase"
+        >
+          Top Sale
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+          <!-- Product 1 -->
+          <div class="text-center bg-black border-2 rounded-2xl p-4">
+            <div class="h-[260px] mb-4">
+              <img
+                src="assets/media/men (1).jpg"
+                alt="White Dress"
+                class="w-full h-full object-cover rounded-xl"
+              />
+            </div>
+            <p class="text-sm uppercase">White Dress</p>
+            <p class="text-xs text-gray-400 mb-3">32 000 ₸</p>
+            <button
+              class="border border-white px-6 py-2 text-xs uppercase hover:bg-white hover:text-black transition"
+            >
+              Buy
+            </button>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="text-center bg-black border-2 rounded-2xl p-4">
+            <div class="h-[260px] mb-4">
+              <img
+                src="assets/media/men (5).jpg"
+                alt="White Dress"
+                class="w-full h-full object-cover rounded-xl"
+              />
+            </div>
+            <p class="text-sm uppercase">White Dress</p>
+            <p class="text-xs text-gray-400 mb-3">32 000 ₸</p>
+            <button
+              class="border border-white px-6 py-2 text-xs uppercase hover:bg-white hover:text-black transition"
+            >
+              Buy
+            </button>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="text-center bg-black border-2 rounded-2xl p-4">
+            <div class="h-[260px] mb-4">
+              <img
+                src="assets/media/men (8).jpg"
+                alt="Black Suit"
+                class="w-full h-full object-cover rounded-xl"
+              />
+            </div>
+            <p class="text-sm uppercase">Black Suit</p>
+            <p class="text-xs text-gray-400 mb-3">38 000 ₸</p>
+            <button
+              class="border border-white px-6 py-2 text-xs uppercase hover:bg-white hover:text-black transition"
+            >
+              Buy
+            </button>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="text-center bg-black border-2 rounded-2xl p-4">
+            <div class="h-[260px] mb-4">
+              <img
+                src="assets/media/men (6).jpg"
+                alt="Classic Coat"
+                class="w-full h-full object-cover rounded-xl"
+              />
+            </div>
+            <p class="text-sm uppercase">Classic Coat</p>
+            <p class="text-xs text-gray-400 mb-3">41 000 ₸</p>
+            <button
+              class="border border-white px-6 py-2 text-xs uppercase hover:bg-white hover:text-black transition"
+            >
+              Buy
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- ================= FEATURE PRODUCT ================= -->
+<section class="bg-white py-24">
+  <div
+    class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center"
+  >
+    <!-- Image -->
+    <div class="h-[520px] flex items-center justify-center">
+      <img
+        id="featureImage"
+        src="assets/media/man (1).jpg"
+        alt="New Collection"
+        class="h-full w-full object-cover rounded-2xl shadow-lg transition-all duration-500"
+      />
+    </div>
+
+    <!-- Product Info -->
+    <div>
+      <h3
+        class="text-3xl md:text-4xl font-semibold tracking-widest mb-4 uppercase text-gray-900"
+      >
+        New Collection
+      </h3>
+
+      <p
+        class="text-gray-600 text-sm md:text-base leading-relaxed mb-8 max-w-md"
+      >
+        Discover our latest statement piece crafted with premium fabric,
+        refined detailing, and a modern silhouette. Designed for comfort and
+        elegance — perfect for everyday luxury.
+      </p>
+
+      <div class="grid grid-cols-2 gap-4 mb-8">
+        <button class="border px-6 py-2 text-xs uppercase font-medium hover:bg-black hover:text-white transition">
+          Size Guide
+        </button>
+        <button class="border px-6 py-2 text-xs uppercase font-medium hover:bg-black hover:text-white transition">
+          Available Colors
+        </button>
+        <button class="border px-6 py-2 text-xs uppercase font-medium hover:bg-black hover:text-white transition">
+          Premium Material
+        </button>
+        <button class="border px-6 py-2 text-xs uppercase font-medium hover:bg-black hover:text-white transition">
+          Care Instructions
+        </button>
+      </div>
+
+      <!-- Toggle Button -->
+      <button
+        onclick="toggleFeatureImage()"
+        class="border border-black px-10 py-3 uppercase text-sm tracking-widest font-semibold hover:bg-black hover:text-white transition"
+      >
+        Explore More
+      </button>
+    </div>
+  </div>
+</section>
+
+<script>
+  let featureToggle = true;
+
+  function toggleFeatureImage() {
+    const img = document.getElementById("featureImage");
+    img.src = featureToggle
+      ? "assets/media/man (3).jpg"
+      : "assets/media/man (3).jpg";
+    featureToggle = !featureToggle;
+  }
+</script>
+
+
+    <!-- ================= GALLERY / PRODUCTS ================= -->
+    <section class="bg-[#430102] py-24 text-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <h3
+          class="text-center text-xl font-light tracking-widest mb-12 uppercase"
+        >
+          Gallery
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+          <!-- Product Card 1 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (1).jfif"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Minimal Pants</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Minimal Pants')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (19).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Classic Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Classic Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (2).png"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Urban Style</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Urban Style')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (11).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Modern Look</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Modern Look')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (3).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Street Fashion</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Street Fashion')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 6 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (4).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Daily Comfort</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Daily Comfort')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 7 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (15).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Premium Fit</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Premium Fit')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (17).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (2).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (1).png"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (16).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[300px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (9).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (26).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (29).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (28).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (31).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (35).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (33).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (36).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (40).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (41).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (42).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (44).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/men (24).jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/164b235aefd0e7c6e75787f905aeb0f5.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/5b3476d1045d66a295c8941111eb9fd9.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/32d55d24042728d0cd99279c95e59bb8.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/7868eedcea73b0d4d1f60b2a587c3f5d.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/68fb745374e5aba2ef71c0a51de18cf2.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/d5029fff030c19ac9b474cebde7bbf90.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/fa73d6baa0b69edc961ea1c7a46b0c06.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/e90e726c1a2fa3dccf3f781e1ffd6316.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  kjjkj-->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/f18b8ee40b1bb1f988127431e4e2ca25.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/c825f6349acce996cd8c016ee02fe327.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/297689130b88eb43d0af288e3adc87fa.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!--  -->
+          <div class="bg-black border-2 rounded-2xl p-4">
+            <div class="h-[350px] overflow-hidden rounded-xl mb-4">
+              <img
+                src="assets/media/248364ca2118113785cd023e64f6db91.jpg"
+                alt="Product"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <h4 class="text-sm font-light mb-2">Elegant Wear</h4>
+            <div class="flex text-yellow-400 text-sm mb-3">★★★★★</div>
+            <button
+              onclick="addToCart('Elegant Wear')"
+              class="w-full py-2 border border-white text-xs tracking-widest uppercase hover:bg-white hover:text-black transition"
+            >
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function addToCart(product) {
+        alert(product + " added to cart 🛒");
+      }
+    </script>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="bg-white py-24">
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center"
+      >
+        <!-- Image -->
+        <div class="h-[380px] overflow-hidden rounded-2xl shadow-lg">
+          <img
+            id="aboutImage"
+            src="assets/media/ilko (7).jpg"
+            alt="About Company"
+            class="h-full w-full object-cover transition-all duration-500"
+          />
+        </div>
+
+        <!-- Content -->
+        <div>
+          <h3
+            class="text-3xl font-light tracking-widest mb-4 uppercase text-gray-900"
+          >
+            About Company
+          </h3>
+
+          <p
+            class="text-gray-600 text-sm md:text-base leading-relaxed mb-6 max-w-md"
+          >
+            The Annex is a modern women’s fashion brand inspired by simplicity,
+            elegance, and confidence. We focus on timeless silhouettes crafted
+            with premium fabrics to bring comfort and style together.
+          </p>
+
+          <ul class="text-sm text-gray-600 space-y-3 mb-8">
+            <li>— Premium quality fabrics</li>
+            <li>— Clean and minimal aesthetics</li>
+            <li>— Designed for everyday elegance</li>
+          </ul>
+
+          <!-- Toggle Button -->
+          <button
+            onclick="toggleImage()"
+            class="border border-black px-8 py-3 uppercase text-sm tracking-widest hover:bg-black hover:text-white transition"
+          >
+            View More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TOGGLE SCRIPT ================= -->
+    <script>
+      let isFirstImage = true;
+
+      function toggleImage() {
+        const img = document.getElementById("aboutImage");
+        if (isFirstImage) {
+          img.src = "assets/media/4bbf2b8a63dee2771066c2681a71b722.jpg";
+        } else {
+         
+        }
+        isFirstImage = !isFirstImage;
+      }
+    </script>
+
+   <!-- FOOTER -->
+<footer
+  id="veloraFooter"
+  class="relative bg-[#430102] overflow-hidden h-screen flex flex-col justify-between"
+>
+  <!-- TOP CONTENT -->
+  <div
+    class="relative z-10 max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-4 gap-12 text-white flex-grow"
+  >
+    <!-- ABOUT -->
+    <div>
+      <p class="text-sm leading-relaxed">
+        Velora is a modern fashion & lifestyle brand focused on clean design,
+        premium quality, and timeless aesthetics.
+      </p>
+    </div>
+
+    <!-- EXPLORE -->
+    <div>
+      <h4 class="text-sm font-semibold mb-4 uppercase tracking-wider">
+        Explore
+      </h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-black transition">Shop</a></li>
+        <li><a href="#" class="hover:text-black transition">Collections</a></li>
+        <li><a href="#" class="hover:text-black transition">About</a></li>
+        <li><a href="#" class="hover:text-black transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL -->
+    <div>
+      <h4 class="text-sm font-semibold mb-4 uppercase tracking-wider">
+        Follow
+      </h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-black transition">Instagram</a></li>
+        <li><a href="#" class="hover:text-black transition">Pinterest</a></li>
+        <li><a href="#" class="hover:text-black transition">Facebook</a></li>
+      </ul>
+    </div>
+
+    <!-- CTA -->
+    <div class="space-y-4">
+      <button
+        class="w-full py-3 rounded-full border border-black text-sm hover:bg-black hover:text-white transition"
+      >
+        Contact Velora
+      </button>
+      <button
+        class="w-full py-3 rounded-full bg-black text-white text-sm hover:opacity-80 transition"
+      >
+        Courses & Tools
+      </button>
+    </div>
+  </div>
+
+  <!-- HUGE CENTER TEXT -->
+  <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full flex justify-center pointer-events-none select-none">
+    <h1
+      id="veloraBigText"
+      class="text-[22vw] font-black uppercase leading-none tracking-tight text-black opacity-95"
+    >
+      VELORA
+    </h1>
+  </div>
+</footer>
+
+<script>
+  const footer = document.getElementById("veloraFooter");
+  const bigText = document.getElementById("veloraBigText");
+
+  footer.addEventListener("mouseenter", () => {
+    bigText.style.opacity = "1";
+  });
+
+  footer.addEventListener("mouseleave", () => {
+    bigText.style.opacity = "0.95";
+  });
+</script>
+
+
+</body>
+</html>
